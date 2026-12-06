@@ -11277,3 +11277,488 @@ Newly resolved: 0
 
 Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
 Thu Nov 26 05:31:24 PST 2026: SUCCESS on attempt 1
+Fri Nov 27 05:38:04 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-11-27
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Fri Nov 27 05:38:06 PST 2026: SUCCESS on attempt 1
+Sat Nov 28 05:38:46 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-11-28
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Sat Nov 28 05:38:47 PST 2026: SUCCESS on attempt 1
+Sun Nov 29 05:40:06 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-11-29
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Sun Nov 29 05:40:07 PST 2026: SUCCESS on attempt 1
+Mon Nov 30 05:39:25 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-11-30
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Mon Nov 30 05:39:26 PST 2026: SUCCESS on attempt 1
+Tue Dec  1 05:36:10 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-12-01
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Tue Dec  1 05:36:10 PST 2026: SUCCESS on attempt 1
+Wed Dec  2 05:32:32 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-12-02
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Wed Dec  2 05:32:34 PST 2026: SUCCESS on attempt 1
+Thu Dec  3 05:36:52 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-12-03
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Thu Dec  3 05:36:53 PST 2026: SUCCESS on attempt 1
+Fri Dec  4 05:37:27 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-12-04
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1346, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1257, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1303, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1252, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1012, in _send_output
+    self.send(msg)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 952, in send
+    self.connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1419, in connect
+    super().connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 923, in connect
+    self.sock = self._create_connection(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 822, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 953, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py", line 300, in <module>
+    run()
+  File "/Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py", line 216, in run
+    markets = fetch_near_term_markets(days=90, limit=200)
+  File "/Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py", line 49, in fetch_near_term_markets
+    with urllib.request.urlopen(req, timeout=15) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 517, in open
+    response = self._open(req, data)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 534, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1389, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1349, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Fri Dec  4 05:37:27 PST 2026: FAILED on attempt 1 (exit code 1)
+Fri Dec  4 05:37:27 PST 2026: Retrying in 300s...
+Fri Dec  4 06:56:41 PST 2026: Attempt 2 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-12-04
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Fri Dec  4 06:56:41 PST 2026: SUCCESS on attempt 2
+Sat Dec  5 05:34:05 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-12-05
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Sat Dec  5 05:34:06 PST 2026: SUCCESS on attempt 1
+Sun Dec  6 05:40:38 PST 2026: Attempt 1 of 3 — running /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration_tracker.py
+LatentForge Live Calibration Tracker v1.1
+Date: 2026-12-06
+
+Checking 42 tracked markets for resolution...
+  No new resolutions today.
+
+Fetching markets closing within 90 days...
+Found 0 qualifying markets
+
+=== CALIBRATION SUMMARY ===
+Total markets tracked: 42
+New predictions today: 0
+Newly resolved: 0
+
+--- PRIMARY TRACK (policy/macro/geopolitics/elections) ---
+  Resolved markets scored: 3
+  Swarm avg Brier:  0.17
+  Crowd avg Brier:  0.1132
+  Naive avg Brier:  0.25
+  Swarm vs naive:   32.0%
+  Swarm vs crowd:   -50.2%
+  Brier Skill Score:-0.5018  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.823  (higher = more uncertain)
+  Swarm dispersion: 40.0pts  (range of swarm predictions)
+  Crowd dispersion: 51.9pts  (range of crowd predictions)
+  Avg divergence:   7.6pts  (avg |swarm - crowd| on resolved markets)
+
+--- FULL TRACK (all categories, for transparency) ---
+  Resolved markets scored: 37
+  Swarm avg Brier:  0.1376
+  Crowd avg Brier:  0.1362
+  Naive avg Brier:  0.25
+  Swarm vs naive:   45.0%
+  Swarm vs crowd:   -1.0%
+  Brier Skill Score:-0.0103  (0=crowd-level, 1=perfect, negative=worse than crowd)
+  Swarm entropy:    0.615  (higher = more uncertain)
+  Swarm dispersion: 46.3pts  (range of swarm predictions)
+  Crowd dispersion: 67.7pts  (range of crowd predictions)
+  Avg divergence:   8.7pts  (avg |swarm - crowd| on resolved markets)
+
+Logs: /Users/latentforge/Projects/latentforge-latentmas/experiments/benchmark/calibration
+Sun Dec  6 05:40:39 PST 2026: SUCCESS on attempt 1
